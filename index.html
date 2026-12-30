@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculator</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="calc">
+  <h1 class="bar">Calculator</h1>
+  <div class="screen" aria-live="polite">
+    <div id="expr"></div>
+    <div id="result">0</div>
+  </div>
+  <div class="keys">
+    <button data-k="Escape" class="soft" aria-label="Clear">C</button>
+    <button data-k="Backspace" class="soft" aria-label="Delete last">⌫</button>
+    <button data-k="%" class="soft" aria-label="Percent">%</button>
+    <button data-k="/" class="soft" aria-label="Divide">÷</button>
+    <button data-k="7">7</button>
+    <button data-k="8">8</button>
+    <button data-k="9">9</button>
+    <button data-k="*" class="soft" aria-label="Multiply">×</button>
+    <button data-k="4">4</button>
+    <button data-k="5">5</button>
+    <button data-k="6">6</button>
+    <button data-k="-" class="soft" aria-label="Subtract">−</button>
+    <button data-k="1">1</button>
+    <button data-k="2">2</button>
+    <button data-k="3">3</button>
+    <button data-k="+" class="soft" aria-label="Add">+</button>
+    <button data-k="0">0</button>
+    <button data-k=".">.</button>
+    <button data-k="Enter" class="soft eq" aria-label="Equals">=</button>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
